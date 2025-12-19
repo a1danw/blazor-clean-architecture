@@ -1,0 +1,40 @@
+@page "/articles"
+
+@* @inject IArticleService ArticleService *@
+@inject ISender Sender
+
+@attribute [StreamRendering]
+
+<PageTitle>Articles</PageTitle>
+<h3>Articles</h3>
+
+<a href="/article-editor" class="btn btn-primary">Create New Article</a>
+
+@if (articles.Count == 0)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    @foreach (var article in articles)
+    {
+        <h4>@article.Title</h4>
+        <p>@article.Content</p>
+        <small>@article.DatePublished</small>
+        <a href="/article-editor/@article.Id">Edit Article</a>
+    }
+}
+
+@code {
+    private List<ArticleResponse> articles = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        var result = await Sender.Send(new GetArticlesQuery());
+        @* var result = await ArticleService.GetAllArticlesAsync(); *@
+        if (result is not null)
+        {
+            articles = result;
+        }
+    }
+}

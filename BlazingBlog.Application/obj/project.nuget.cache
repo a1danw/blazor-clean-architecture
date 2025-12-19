@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "xPF4QB7dNW8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\aidan.walker\\Desktop\\Learning\\blazor-clean-arch-main\\BlazingBlog.Application\\BlazingBlog.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\aidan.walker\\.nuget\\packages\\mapster\\7.4.0\\mapster.7.4.0.nupkg.sha512",
+    "C:\\Users\\aidan.walker\\.nuget\\packages\\mapster.core\\1.2.1\\mapster.core.1.2.1.nupkg.sha512",
+    "C:\\Users\\aidan.walker\\.nuget\\packages\\mediatr\\12.4.1\\mediatr.12.4.1.nupkg.sha512",
+    "C:\\Users\\aidan.walker\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\aidan.walker\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.1\\microsoft.extensions.dependencyinjection.abstractions.9.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

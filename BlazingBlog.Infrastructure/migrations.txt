@@ -1,0 +1,4 @@
+SQL Server express is windows only - "DefaultConnection": "Server=localhost\\SQLEXPRESS;Database=BlazingBlogDb;Trusted_Connection=true;TrustServerCertificate=true;"
+Visual Studio PM - Add-Migration Initial or dotnet ef migrations add Initial on mac
+Create DB - Update-Database
+
